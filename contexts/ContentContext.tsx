@@ -10,7 +10,7 @@ const defaultContent: SiteContent = {
     highlight: "(인프라)전문가과정",
     description: "\n으로 거듭나세요",
     stats: [
-      { label: '교육기간', value: '26.10.21~27.5.11' },
+      { label: '교육기간', value: '27.1.12 ~ 27.8.3' },
       { label: '교육시간', value: '평일 09:00~18:00 (1일 8시간)' },
       { label: '교육방법', value: '100% 온라인 실시간' },
       { label: '자비부담금', value: '0 ~ 60만원' },
@@ -85,9 +85,9 @@ interface ContentContextType {
 
 const ContentContext = createContext<ContentContextType | undefined>(undefined);
 
-// 버전을 v9로 올려서 로컬 스토리지를 강제 갱신함
-const STORAGE_KEY = 'site_content_v9';
-const LOG_KEY = 'visitor_logs_v9';
+// 버전을 v11로 올려서 로컬 스토리지를 강제 갱신함
+const STORAGE_KEY = 'site_content_v11';
+const LOG_KEY = 'visitor_logs_v11';
 
 export const ContentProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
   const [content, setContent] = useState<SiteContent>(defaultContent);
