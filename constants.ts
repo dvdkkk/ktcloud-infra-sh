@@ -5,11 +5,11 @@ export const COURSES: Course[] = [
   {
     id: 'course-kt-cloud-1',
     type: 'engineer',
-    title: 'KT Cloud 클라우드 엔지니어링(인프라) 전문가과정',
-    subTitle: '확장성과 안정성을 구축하는 인프라 전문가 과정',
+    title: 'KT Cloud | kt cloud 클라우드 인프라 - 7회차',
+    subTitle: '확장성과 안정성을 구축하는 인프라 전문가 과정 (단독오픈!)',
     description: '100% 온라인 실시간 강의로 진행되는 KT Cloud 클라우드 엔지니어링 전문가 과정입니다. 리눅스, 네트워크, 데이터베이스, 쿠버네티스, AWS, 오픈스택 등 클라우드 인프라의 핵심 기술을 마스터합니다.',
     duration: '7개월 과정',
-    schedule: '27년 01월 12일 ~ 08월 03일 (27.1.12 ~ 27.8.3)',
+    schedule: '27년 01월 12일 ~ 27년 08월 03일',
     classTime: '평일 09:00~18:00 (1일 8시간)',
     capacity: '26명',
     locations: '100% 온라인 실시간',
@@ -19,20 +19,19 @@ export const COURSES: Course[] = [
       { category: '02. 클라우드 서비스를 위한 네트워크 기본', subjects: ['데이터 센터 네트워크 기술', '접근 제어와 트래픽 관리', '라우팅과 스위칭', '클라우드 데이터 센터 운영을 위한 BGP, MPLS'] },
       { category: '03. 데이터 베이스', subjects: ['관리형 데이터베이스의 이해', '쿼리 작성과 최적화', 'elasticsearch(opensearch) 기반의 데이터 관리', 'elasticsearch 로 시작하는 머신러닝'] },
       { category: '04. 클라우드 자동화를 위한 파이썬 프로그래밍', subjects: ['변수와 자료형', '기본 문법(if, for, while)', '함수의 개념과 작성', '객체지향 프로그래밍'] },
-      { category: '05. 스트리밍 데이터 처리를 위한 분산 플랫폼', subjects: ['컨테이너 기반의 카프카 설치', '메시지 작성과 데이터 읽기', '데이터 파이프라인', '대용량 데이터 분석 및 시각화'] },
-      { category: '06. 오픈소스 쿠버네티스 아키텍처 설계 및 구현', subjects: ['Pod 기반의 애플리케이션 배포', '서비스, 인그레스를 이용한 애플리케이션 접속', 'Pod 자원관리 및 모니터링', 'k8s 기반의 CI.CD', '고가용성 기반의 k8s 클러스터'] },
+      { category: '05. 스트리밍 데이터 처리를 위한 분산 플랫폼', subjects: ['컨테이너 기반의 카프카 설치', '메시지 작성과 데이터 읽기', '데이터 파이프라인', '(토이프로젝트) 카프카, ES, Kibana 기반 대용량 데이터 분석 및 시각화'] },
+      { category: '06. 오픈소스 쿠버네티스 아키텍처 설계 및 구현', subjects: ['Pod 기반의 애플리케이션 배포', '서비스, 인그레스를 이용한 애플리케이션 접속', 'Pod 자원관리 및 모니터링', 'k8s 기반의 CI.CD', '고가용성 기반의 k8s 클러스터(멀티 master, etcd 백업/복구)'] },
       { category: '07. MLOps 인프라', subjects: ['notebook server', 'katib', 'pipeline', 'KFServe'] },
-      { category: '08. IaC 기반의 인프라 설계', subjects: ['테라폼을 사용한 코드형 인프라', '테라폼을 사용한 인프라 배포 자동화', 'Terraform 기반 클라우드 인프라 환경 구현'] },
+      { category: '08. IaC 기반의 인프라 설계', subjects: ['테라폼을 사용한 코드형 인프라', '테라폼을 사용한 인프라 배포 자동화', '(토이프로젝트) Terraform 기반 클라우드 인프라 환경 구현(AWS, OpenStack)'] },
       { category: '09. 컨테이너 서비스 개발을 위한 Docker platform 활용', subjects: ['Dockerfile 이용한 이미지 작성', '도커 컨테이너와 이미지 구조 이해', '도커 컴포즈를 이용한 컨테이너 환경 설계'] },
       { category: '10. AWS 클라우드 기술', subjects: ['EC2 인스턴스', 'VPC, Subnet 기반의 네트워크 환경 설계', '데이터베이스와 스토리지'] },
-      { category: '11. 고가용성 중심의 AWS 아키텍처 설계', subjects: ['AWS 기반의 IaC', '서버리스 아키텍처', '멀티 티어 아키텍처 설계', '멀티 리전, 멀티 존 구성', '오토 스케일링'] },
+      { category: '11. 고가용성 중심의 AWS 아키텍처 설계', subjects: ['AWS 기반의 IaC', '서버리스 아키텍처', '멀티 티어 아키텍처 설계', '멀티 리전, 멀티 존 구성', 'ASG/keda + karpenter 기반의 오토 스케일링'] },
       { category: '12. 생성형 AI 서비스 개발을 위한 Amazon Bedrock', subjects: ['프롬프트 엔지니어링', 'RAG 구현하기', 'Bedrock 으로 Agent 구현하기'] },
-      { category: '13. DevOps 환경에서의 CI/CD', subjects: ['젠킨스 동작원리 및 파이프라인', 'github 와의 연동', 'argoCD 활용'] },
+      { category: '13. DevOps 환경에서의 CI/CD', subjects: ['젠킨스 동작원리 및 파이프라인', 'github 와의 연동(gitOps, webhook)', 'argoCD 활용'] },
       { category: '14. 서비스메시 기반의 MSA 설계 및 관리', subjects: ['서비스 메시의 이해', '이스티오 게이트웨이와 프락시', '네트워크 제어하기'] },
-      { category: '15. 오픈스택 기반 프라이빗 클라우드 구현', subjects: ['컨테이너 기반의 오픈스택 배포', '네트워크/컨트롤/스토리지/컴퓨트 서비스', '오픈스택환경에서의 쿠버네티스', '로드밸런서(octavia)', '웹서비스 환경 구현'] },
-      { category: '16. 오픈시프트(OpenShift) 구축', subjects: ['컨테이너 기술과 서비스 생성', '애플리케이션 배포 및 트러블 슈팅'] },
-      { category: '17. KT클라우드 플랫폼', subjects: ['KT클라우드 공인교육'] },
-      { category: '18. Azure 클라우드', subjects: ['사용자와 그룹, 액세스 관리', '가상네트워크, 가상머신, 스토리지', '고가용성과 부하분산'] },
+      { category: '15. 오픈스택 기반 프라이빗 클라우드 구현', subjects: ['컨테이너 기반의 오픈스택 배포(kolla-ansible)', '네트워크/컨트롤/스토리지/컴퓨트 서비스', '오픈스택환경에서의 쿠버네티스', '로드밸런서(octavia), kubernetes 서비스 환경 구성', '(토이프로젝트) 오픈스택 환경에서의 웹서비스 환경 구현 (octavia, nova, trove, cinder)'] },
+      { category: '16. KT클라우드 플랫폼', subjects: ['KT클라우드 교육'] },
+      { category: '17. Azure 클라우드', subjects: ['사용자와 그룹, 액세스 관리', '가상네트워크, 가상머신, 스토리지', '고가용성과 부하분산'] },
     ]
   }
 ];
@@ -54,8 +53,6 @@ export const PROCESS_STEPS: ProcessStep[] = [
 ];
 
 export const TARGET_AUDIENCE = [
-  "비전공자지만 클라우드 분야 등 관심있는 분!",
-  "IT관련 학과 전공했으나 실무능력 향상 하고 싶은 분!",
   "클라우드 인프라 및 시스템 엔지니어 지망생",
   "인프라 자동화(IaC) 역량을 쌓고 싶은 개발자",
   "하이브리드/멀티 클라우드 환경에 관심 있는 IT 전문가"

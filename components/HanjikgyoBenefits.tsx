@@ -1,7 +1,7 @@
 
 import React, { useRef, useState, useEffect, ReactNode } from 'react';
 import { 
-  Gift, Monitor, Cloud, Cpu, BookOpen, Book, Code2, Trophy, Wallet
+  Gift, Monitor, Cloud, Cpu, Book, Server, Briefcase, Trophy, Wallet, Laptop
 } from 'lucide-react';
 import { ApplyButton } from './ApplyButton';
 
@@ -54,7 +54,7 @@ export const HanjikgyoBenefits: React.FC = () => {
     },
     {
       id: 2,
-      title: "프로젝트 클라우드 지원",
+      title: "프로젝트 비용 지원",
       desc: "팀 프로젝트의 성장을 위해 클라우드 비용을 지원합니다.",
       icon: Cloud,
       highlight: "text-cyan-500"
@@ -68,24 +68,25 @@ export const HanjikgyoBenefits: React.FC = () => {
     },
     {
       id: 4,
-      title: "인프런 콘텐츠 제공",
-      desc: "합격 시점부터 한 달 간 인프런 강의를 무제한으로 수강하실 수 있습니다.",
-      icon: BookOpen,
-      highlight: "text-orange-500"
-    },
-    {
-      id: 5,
       title: "훈련 교재 제공",
-      desc: "학습 및 지식 성장을 위해 선정된 전문 서적을 제공합니다.",
+      desc: "학습 및 실습을 위해 선정된 전문 서적을 제공합니다.",
       icon: Book,
       highlight: "text-green-500"
     },
     {
-      id: 6,
-      title: "모의 코딩 테스트 지원",
-      desc: "실전 같은 모의 테스트로 실력을 검증하고 한 단계 도약하세요.",
-      icon: Code2,
+      id: 5,
+      title: "kt cloud 플랫폼 지원",
+      desc: "학습 및 실습을 위해 kt cloud 플랫폼을 제공합니다.",
+      icon: Server,
       highlight: "text-red-500"
+    },
+    {
+      id: 6,
+      title: "채용 연계 지원",
+      desc: "TECH UP 교육생 및 수료생을 대상으로 기업과의 채용 연계 기회를 제공합니다.",
+      note: "* kt cloud, 토스뱅크 등 채용 연계 기업은 추후 추가 또는 변경될 수 있습니다.",
+      icon: Briefcase,
+      highlight: "text-purple-500"
     },
     {
       id: 7,
@@ -100,6 +101,13 @@ export const HanjikgyoBenefits: React.FC = () => {
       desc: "성장과 연계된 장려금으로 월 최대 300,000원의 훈련장려금이 지급됩니다.",
       icon: Wallet,
       highlight: "text-emerald-500"
+    },
+    {
+      id: 9,
+      title: "학습용 노트북 대여",
+      desc: "최적의 환경에서 학습할 수 있도록 노트북을 제공합니다.",
+      icon: Laptop,
+      highlight: "text-orange-500"
     },
   ];
 
@@ -128,7 +136,7 @@ export const HanjikgyoBenefits: React.FC = () => {
         </div>
 
         {/* Benefit Items Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {benefits.map((benefit, idx) => {
             const Icon = benefit.icon;
             return (
@@ -145,6 +153,12 @@ export const HanjikgyoBenefits: React.FC = () => {
                       <p className="text-zinc-400 text-sm leading-relaxed break-keep font-medium">
                           {benefit.desc}
                       </p>
+
+                      {benefit.note && (
+                        <p className="text-zinc-500 text-xs leading-relaxed break-keep mt-2">
+                          {benefit.note}
+                        </p>
+                      )}
                   </div>
               </Reveal>
             );

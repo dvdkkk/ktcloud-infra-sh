@@ -64,14 +64,17 @@ export const Hero: React.FC = () => {
               <div className="flex items-center gap-3">
                 <Cpu className="text-red-600 hidden md:block" size={32} />
                 <h2 id="course-title" className="text-2xl md:text-4xl font-black text-white tracking-tighter">
-                  KT Cloud 클라우드 엔지니어링 (인프라) 전문가과정
+                  KT Cloud | kt cloud 클라우드 인프라 - 7회차
                 </h2>
               </div>
+              <p className="text-zinc-300 text-sm md:text-base font-semibold mt-1 break-keep">
+                확장성과 안정성을 구축하는 인프라 전문가 과정 <span className="text-red-500 font-bold">(단독오픈!)</span>
+              </p>
             </div>
           </div>
         </div>
 
-        {/* Recruitment Info Summary (6 Items) */}
+        {/* Recruitment Info Summary (5 Items) */}
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4 w-full border-t border-white/10 pt-10 bg-black/10 backdrop-blur-sm rounded-2xl">
           {hero.stats.map((stat, idx) => (
             <div key={idx} className="flex flex-col items-center justify-center p-4 rounded-xl bg-zinc-900/40 border border-white/5 hover:border-red-600/30 transition-colors group">
@@ -82,6 +85,17 @@ export const Hero: React.FC = () => {
               <p className={`text-sm md:text-lg font-black break-keep ${stat.value.includes('모집 중') ? 'text-red-600' : stat.label === '교육기간' ? 'text-yellow-400' : 'text-white'}`}>
                 {stat.value}
               </p>
+              {stat.label === '자비부담금' && (
+                <div className="mt-1 text-[10px] md:text-xs text-zinc-400 leading-snug break-keep">
+                  <p className="text-zinc-300 font-semibold">(19,166,400원 정부지원)</p>
+                  <p className="text-zinc-500 mt-0.5">* 지원 유형에 따라 자비 부담금 발생 또는 전부 지원</p>
+                </div>
+              )}
+              {stat.label === '훈련장려금' && (
+                <p className="mt-1 text-[10px] md:text-xs text-zinc-400 leading-snug break-keep">
+                  국민취업지원제도 1유형 시 60만원 추가 지급
+                </p>
+              )}
             </div>
           ))}
         </div>
