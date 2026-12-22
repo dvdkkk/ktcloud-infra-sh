@@ -280,7 +280,7 @@ export const VisionSection: React.FC = () => {
                     </li>
                     <li className="flex items-center gap-2">
                         <Check size={14} className="text-red-500" />
-                        <span className="font-bold text-white">현직자 1:1 멘토링</span>
+                        <span className="font-bold text-white">현직자 그룹 멘토링</span>
                     </li>
                 </ul>
               </div>

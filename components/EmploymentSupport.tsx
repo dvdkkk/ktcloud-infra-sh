@@ -46,7 +46,7 @@ export const EmploymentSupport: React.FC = () => {
     {
       id: 1,
       title: "kt cloud 현직자 멘토링",
-      desc: "현직 전문가와의 1:1 혹은 그룹 멘토링을 통해 실무 경험과 진로 방향에 대한 깊이 있는 인사이트를 얻습니다.",
+      desc: "현직 전문가와의 그룹 멘토링을 통해 실무 경험과 진로 방향에 대한 깊이 있는 인사이트를 얻습니다.",
       icon: Users,
       color: "text-blue-500",
       bgHover: "group-hover:bg-blue-500/10",
@@ -55,7 +55,7 @@ export const EmploymentSupport: React.FC = () => {
     {
       id: 2,
       title: "TECH UP 해커톤",
-      desc: "훈련생들이 모여 아이디어를 구체화하고 팀워크로 완성하며 실전 같은 프로젝트 경험을 쌓는 대규모 해커톤입니다.",
+      desc: "훈련생들이 모여 아이디어를 구체화하고 팀워크로 완성하며 실전 같은 프로젝트 경험을 쌓는 해커톤입니다.",
       icon: Trophy,
       color: "text-yellow-500",
       bgHover: "group-hover:bg-yellow-500/10",

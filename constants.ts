@@ -44,7 +44,7 @@ export const EMPLOYMENT_STATUS: EmploymentStatus[] = [
 ];
 
 export const PROCESS_STEPS: ProcessStep[] = [
-  { step: '01', title: 'kt cloud 현직자 멘토링', description: '현직 전문가와의 1:1 혹은 그룹 멘토링을 통해 실무 경험과 진로 방향에 대한 깊이 있는 인사이트를 얻습니다.' },
+  { step: '01', title: 'kt cloud 현직자 멘토링', description: '현직 전문가와의 그룹 멘토링을 통해 실무 경험과 진로 방향에 대한 깊이 있는 인사이트를 얻습니다.' },
   { step: '02', title: 'TECH UP 해커톤', description: '훈련생들이 모여 아이디어를 구체화하고 팀워크로 완성하며 실전 같은 프로젝트 경험을 쌓는 해커톤입니다.' },
   { step: '03', title: 'kt cloud 현직자 특강', description: '업계 전문가들이 직접 전하는 생생한 현장 사례와 최신 기술 동향을 통해 직무 역량을 배울 수 있습니다.' },
   { step: '04', title: 'kt cloud 현직자 코드리뷰', description: '현업 개발자에게 코드 품질과 구조에 대한 피드백을 받아 실무 수준의 개발 역량을 빠르게 성장시킬 수 있습니다.' },
